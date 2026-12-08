@@ -1,0 +1,11 @@
+transformers>=4.44
+accelerate>=0.33
+bitsandbytes>=0.43
+sentencepiece
+bert-score>=0.3.13
+sentence-transformers>=3.0
+sacrebleu>=2.4
+pyyaml
+pandas
+matplotlib
+requests

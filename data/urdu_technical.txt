@@ -1,0 +1,31 @@
+# Formal / technical Urdu medical words a lay reader is unlikely to know (heuristic list; extend after annotation)
+ذیابیطس
+فشار
+عارضہ
+عوارض
+اسہال
+تشنج
+ورم
+سوزش
+قلبی
+کبدی
+گردوی
+تنفسی
+مانع
+تجویز
+ادویات
+مزمن
+حاد
+تعدیہ
+اختلاج
+نکسیر
+ضعف
+غشی
+حساسیت
+مقدار خوراک
+استعمال کنندہ
+معالج
+انجذاب
+تاثیر
+مضمرات
+پیچیدگیاں

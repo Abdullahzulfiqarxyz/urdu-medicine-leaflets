@@ -1,0 +1,103 @@
+term	plain_english	plain_urdu	roman_urdu
+hypertension	high blood pressure	ہائی بلڈ پریشر	high blood pressure
+hypotension	low blood pressure	لو بلڈ پریشر	low blood pressure
+hyperglycemia	high blood sugar	خون میں شوگر زیادہ ہونا	khoon mein sugar ziada hona
+hypoglycemia	low blood sugar	خون میں شوگر کم ہونا	khoon mein sugar kam hona
+diabetes mellitus	diabetes	شوگر کی بیماری	sugar ki bimari
+renal impairment	kidney problems	گردوں کی کمزوری	gurdon ki kamzori
+renal failure	kidney failure	گردے فیل ہونا	gurde fail hona
+renal	kidney	گردوں کا	gurdon ka
+hepatic impairment	liver problems	جگر کی کمزوری	jigar ki kamzori
+hepatotoxicity	liver damage	جگر کو نقصان	jigar ko nuqsan
+hepatic	liver	جگر کا	jigar ka
+cardiac	heart	دل کا	dil ka
+myocardial infarction	heart attack	دل کا دورہ	dil ka daura
+arrhythmia	irregular heartbeat	دل کی دھڑکن بے ترتیب ہونا	dil ki dharkan be-tarteeb hona
+tachycardia	fast heartbeat	دل کی دھڑکن تیز ہونا	dil ki dharkan tez hona
+bradycardia	slow heartbeat	دل کی دھڑکن آہستہ ہونا	dil ki dharkan aahista hona
+palpitations	feeling your heartbeat	دل کی دھڑکن محسوس ہونا	dil ki dharkan mehsoos hona
+edema	swelling	سوجن	soojan
+dyspnea	shortness of breath	سانس پھولنا	saans phoolna
+pruritus	itching	خارش	kharish
+urticaria	hives	جلد پر دانے اور خارش	jild par daane aur kharish
+rash	skin rash	جلد پر دانے	jild par daane
+erythema	skin redness	جلد کی سرخی	jild ki surkhi
+nausea	feeling sick	متلی	matli
+emesis	vomiting	الٹی	ulti
+vomiting	vomiting	الٹی	ulti
+diarrhea	loose motions	دست	dast
+constipation	constipation	قبض	qabz
+dyspepsia	indigestion	بدہضمی	bad-hazmi
+abdominal pain	stomach pain	پیٹ میں درد	pait mein dard
+headache	headache	سر درد	sar dard
+dizziness	dizziness	چکر آنا	chakkar aana
+vertigo	spinning feeling	سر گھومنا	sar ghoomna
+somnolence	sleepiness	غنودگی	ghanoodgi
+insomnia	trouble sleeping	نیند نہ آنا	neend na aana
+fatigue	tiredness	تھکاوٹ	thakawat
+asthenia	weakness	کمزوری	kamzori
+myalgia	muscle pain	پٹھوں میں درد	pathon mein dard
+arthralgia	joint pain	جوڑوں میں درد	joron mein dard
+pyrexia	fever	بخار	bukhar
+anaphylaxis	severe allergic reaction	شدید الرجی	shadeed allergy
+hypersensitivity	allergy	الرجی	allergy
+angioedema	swelling of face, lips or throat	چہرے، ہونٹوں یا گلے کی سوجن	chehre, honton ya gale ki soojan
+contraindicated	must not be used	استعمال نہ کریں	istemal na karein
+contraindication	reason not to use	استعمال نہ کرنے کی وجہ	istemal na karne ki wajah
+adverse reactions	side effects	مضر اثرات	muzir asraat
+adverse reaction	side effect	مضر اثر	muzir asar
+adverse effects	side effects	مضر اثرات	muzir asraat
+concomitant	together with	ساتھ ساتھ	saath saath
+coadministration	taking together	ایک ساتھ لینا	aik saath lena
+administer	give	دیں	dein
+administration	taking	لینا	lena
+orally	by mouth	منہ کے ذریعے	munh ke zariye
+oral	by mouth	منہ سے	munh se
+intravenous	into a vein	رگ میں	rag mein
+subcutaneous	under the skin	جلد کے نیچے	jild ke neeche
+topical	on the skin	جلد پر	jild par
+once daily	once a day	دن میں ایک بار	din mein aik baar
+twice daily	two times a day	دن میں دو بار	din mein do baar
+three times daily	three times a day	دن میں تین بار	din mein teen baar
+every 12 hours	every 12 hours	ہر 12 گھنٹے بعد	har 12 ghante baad
+every 8 hours	every 8 hours	ہر 8 گھنٹے بعد	har 8 ghante baad
+every 6 hours	every 6 hours	ہر 6 گھنٹے بعد	har 6 ghante baad
+with meals	with food	کھانے کے ساتھ	khane ke saath
+on an empty stomach	before eating	خالی پیٹ	khaali pait
+maximum daily dose	most you can take in a day	ایک دن میں زیادہ سے زیادہ مقدار	aik din mein ziada se ziada miqdar
+dose	amount of medicine	خوراک	khuraak
+dosage	how much medicine to take	دوا کی مقدار	dawa ki miqdar
+titrate	slowly change the dose	خوراک آہستہ آہستہ بدلیں	khuraak aahista aahista badlein
+discontinue	stop taking	دوا بند کر دیں	dawa band kar dein
+overdose	too much medicine	دوا کی زیادہ مقدار	dawa ki ziada miqdar
+pregnancy	pregnancy	حمل	hamal
+lactation	breastfeeding	دودھ پلانا	doodh pilana
+nursing mothers	breastfeeding mothers	دودھ پلانے والی مائیں	doodh pilane wali maaein
+pediatric	children	بچوں	bachon
+geriatric	elderly	بزرگ افراد	buzurg afraad
+elderly	older people	بزرگ افراد	buzurg afraad
+infection	infection	انفیکشن	infection
+bacterial	caused by bacteria	جراثیم سے ہونے والا	jaraseem se hone wala
+fungal	caused by fungus	پھپھوندی سے ہونے والا	phaphoondi se hone wala
+gastrointestinal	stomach and gut	معدہ اور آنتیں	meda aur aantein
+gastrointestinal bleeding	bleeding in the stomach or gut	معدے یا آنتوں سے خون آنا	mede ya aanton se khoon aana
+hemorrhage	heavy bleeding	شدید خون بہنا	shadeed khoon behna
+thrombocytopenia	low platelets	خون میں پلیٹلیٹس کم ہونا	khoon mein platelets kam hona
+anemia	low blood	خون کی کمی	khoon ki kami
+neutropenia	low white blood cells	سفید خلیوں کی کمی	safaid khaliyon ki kami
+seizures	fits	دورے	daure
+convulsions	fits	جھٹکے	jhatke
+syncope	fainting	بے ہوش ہونا	be-hosh hona
+hyperkalemia	high potassium	خون میں پوٹاشیم زیادہ ہونا	khoon mein potassium ziada hona
+hyponatremia	low salt in blood	خون میں نمک کم ہونا	khoon mein namak kam hona
+lactic acidosis	dangerous build-up of acid in the blood	خون میں تیزاب کا خطرناک حد تک بڑھنا	khoon mein tezab ka khatarnak had tak barhna
+suicidal ideation	thoughts of self-harm	خود کو نقصان پہنچانے کے خیالات	khud ko nuqsan pohanchane ke khayalaat
+photosensitivity	skin sensitive to sunlight	دھوپ سے جلد کی حساسیت	dhoop se jild ki hassasiyat
+tendon rupture	torn tendon	پٹھے کا بندھن ٹوٹنا	pathe ka bandhan tootna
+efficacy	how well it works	اثر	asar
+prophylaxis	prevention	بچاؤ	bachao
+chronic	long-lasting	دائمی	daimi
+acute	sudden	اچانک	achanak
+symptoms	signs of illness	علامات	alamaat
+physician	doctor	ڈاکٹر	doctor
+healthcare provider	doctor or nurse	ڈاکٹر یا نرس	doctor ya nurse

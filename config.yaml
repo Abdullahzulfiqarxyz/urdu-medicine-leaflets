@@ -1,0 +1,48 @@
+# Experiment configuration for "Plain-Language Medicine Leaflets for Pakistani Patients"
+seeds: [42, 1024, 2026]
+languages: [urdu, roman_urdu]
+
+data:
+  drug_list: data/drugs.txt          # 50 commonly prescribed medicines (generic names)
+  leaflets_out: data/leaflets.jsonl  # built by 01_fetch_leaflets.py from openFDA
+  max_words_per_section: 120         # keeps each leaflet within one LLM context
+  n_exemplar_leaflets: 5             # held out for few-shot examples; never evaluated
+  sections: [indications, dosage, contraindications, warnings, side_effects]
+
+mt:
+  model: facebook/nllb-200-distilled-600M
+  src_lang: eng_Latn
+  tgt_lang: urd_Arab
+  max_length: 512
+  num_beams: 4
+
+llms:
+  # Open-weight instruction models that fit a 16 GB Colab T4 in 4-bit NF4.
+  qwen2.5-7b:  Qwen/Qwen2.5-7B-Instruct
+  llama3.1-8b: meta-llama/Llama-3.1-8B-Instruct   # gated: accept licence on Hugging Face first
+  gemma2-9b:   google/gemma-2-9b-it              # gated: accept licence on Hugging Face first
+
+generation:
+  temperature: 0.7
+  top_p: 0.9
+  max_new_tokens: 1280   # Urdu needs ~2-3 tokens per word; gold exemplars are ~300 words
+  quantization: nf4    # nf4 | int8 | fp16 (efficiency study varies this for one model)
+
+# Systems compared. "prompt" systems are run for every LLM above.
+systems:
+  - {name: B1_rule_glossary_mt, type: classical}       # rule-based simplification -> NLLB -> rule transliteration
+  - {name: B2_nllb_direct,      type: neural_mt}       # NLLB translation of the original leaflet, no simplification
+  - {name: zero_shot,           type: prompt, shots: 0, glossary: false}
+  # 2 shots, not 3: 3 full exemplars made ~7k-token prompts that ran out of memory on a T4
+  # and exceed Gemma-2's 8k context once 1280 output tokens are added.
+  - {name: few_shot,            type: prompt, shots: 2, glossary: false}
+  - {name: few_shot_glossary,   type: prompt, shots: 2, glossary: true}   # proposed (full) system
+
+evaluation:
+  bertscore_model: microsoft/deberta-xlarge-mnli
+  labse_model: sentence-transformers/LaBSE
+  bootstrap_iterations: 1000
+  alpha: 0.05
+  error_sample_size: 60
+  roman_backtranslator: qwen2.5-7b   # NLLB has no Roman Urdu; one fixed LLM back-translates all Roman outputs (greedy)
+  annotation_leaflets: 15            # leaflets sampled for human safety review

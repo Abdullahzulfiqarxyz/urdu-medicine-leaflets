@@ -1,0 +1,51 @@
+# Generic names (US label names used for openFDA lookup). Pakistani brand examples in comments.
+metformin            # Glucophage
+glimepiride          # Amaryl
+sitagliptin          # Januvia
+insulin glargine     # Lantus
+amlodipine           # Norvasc
+losartan             # Cozaar / Eziday
+lisinopril
+bisoprolol           # Concor
+atenolol             # Tenormin
+hydrochlorothiazide
+furosemide           # Lasix
+atorvastatin         # Lipitor
+rosuvastatin         # Crestor
+clopidogrel          # Plavix
+aspirin
+warfarin
+acetaminophen        # paracetamol / Panadol
+ibuprofen            # Brufen
+diclofenac           # Voltaren
+naproxen
+tramadol
+amoxicillin          # Amoxil
+amoxicillin and clavulanate potassium   # Augmentin
+azithromycin         # Zithromax
+ciprofloxacin        # Ciproxin
+levofloxacin         # Tavanic
+cefixime
+cephalexin
+metronidazole        # Flagyl
+doxycycline
+fluconazole
+omeprazole           # Risek
+esomeprazole         # Nexum
+pantoprazole
+famotidine
+ondansetron
+loperamide
+cetirizine
+loratadine
+montelukast          # Singulair
+salbutamol           # albuterol in US labels; looked up as albuterol
+prednisolone
+levothyroxine        # Thyroxine
+sertraline
+escitalopram
+alprazolam           # Xanax
+gabapentin
+pregabalin           # Lyrica
+folic acid
+ferrous sulfate
